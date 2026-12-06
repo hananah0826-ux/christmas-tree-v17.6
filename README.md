@@ -1,9 +1,13 @@
 # christmas-tree-v17.6
 
-Grand Luxury Tree v17.6.5 — single-file Three.js + MediaPipe Hands gesture-controlled Christmas tree.
+Grand Luxury Tree v17.6.5 — Three.js + MediaPipe Hands 手势控制圣诞树。
 
-- Source: Hwescon/christmas-tree-v17.6
-- Single page: `index.html`
-- Deployed via GitHub Pages.
+- 源仓库：Hwescon/christmas-tree-v17.6
+- 入口：`index.html`（分片加载器）
+- 页面原文被拆成 114 个 base64 分片，存放在 `data/ch001.b64.txt` … `data/ch114.b64.txt`，由 `index.html` 在浏览器端按序解码、拼装并执行。
 
-打开 `index.html` 即可查看，或通过 Pages 链接访问。
+## 开启 GitHub Pages
+
+仓库 → Settings → Pages → Source 选择 `Deploy from a branch`，分支 `main`，目录 `/ (root)`，保存后等待发布。
+
+发布地址：https://hananah0826-ux.github.io/christmas-tree-v17.6/
